@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "1": {
+      "name": "Server 1",
+      "host": "http://appmx.shop:80"
+    },
+    "2": {
+      "name": "Server 2",
+      "host": "http://max4k.xyz:80"
+    }
+  }
+}
